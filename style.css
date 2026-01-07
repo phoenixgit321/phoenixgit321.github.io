@@ -1,0 +1,572 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  color: #0E1F2F;
+
+  /* Soft professional gradient using your palette */
+  background: linear-gradient(
+    135deg,
+    #0E1B48 0%,
+    #27425D 20%,
+    #87A7D0 40%,
+    #E2CAD8 65%,
+    #C18DB4 85%
+  );
+}
+
+section {
+  padding: 50px 10%;
+  max-width: 1000px;
+  margin: 30px auto;
+
+  background: rgba(255, 255, 255, 0.88);
+  border-radius: 16px;
+
+  box-shadow: 0 10px 30px rgba(14, 31, 47, 0.15);
+}
+
+
+.hero {
+  text-align: center;
+  padding: 110px 40px;   /* increased height */
+  border-radius: 28px;
+  max-width: 1200px;
+  margin: 60px auto;
+
+  background: linear-gradient(
+    135deg,
+    #0E1B48,
+    #27425D
+  );
+
+  color: #ffffff;
+  box-shadow: 0 30px 70px rgba(14, 31, 47, 0.45);
+  transition: transform 0.45s ease;
+}
+
+.hero:hover {
+  transform: scale(1.015);
+}
+
+.hero h1 {
+  font-size: 3.4rem;   /* bigger name */
+  margin-bottom: 10px;
+  color: #E2CAD8;
+}
+
+.hero h2 {
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #87A7D0;
+  margin-bottom: 22px;
+}
+
+.hero p {
+  max-width: 750px;
+  margin: auto;
+  font-size: 1.1rem;
+  line-height: 1.75;
+  color: #f1f5f9;
+}
+
+/* Subtle hover lift */
+.hero:hover {
+  transform: scale(1.01);
+}
+
+/* Name */
+.hero h1 {
+  font-size: 20rem;
+  margin-bottom: 8px;
+  color: #E2CAD8;
+}
+
+/* Role */
+.hero h2 {
+  font-weight: 400;
+  color: #87A7D0;
+  margin-bottom: 15px;
+}
+
+/* Intro text */
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  color: #f1f5f9;
+}
+
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.buttons a {
+  display: inline-block;
+  margin: 12px;
+  padding: 12px 26px;
+  border-radius: 10px;
+
+  background: linear-gradient(
+    to right,
+    #C18DB4,
+    #87A7D0
+  );
+
+  color: #0E1F2F;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.buttons a:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+
+.project-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-top: 15px;
+}
+/* ===============================
+   EDUCATION GLASS CARDS
+================================ */
+
+.education-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: -10px;
+}
+
+/* Glass card base */
+.edu-card {
+  width: 280px;
+  padding: 25px;
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 12px 30px rgba(14, 31, 47, 0.25);
+
+  text-align: center;
+  color: #0E1F2F;
+
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* Title */
+.edu-card h4 {
+  margin-bottom: 8px;
+  color: #0E1B48;
+}
+
+/* Institution */
+.edu-card p {
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Duration */
+.edu-card span {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #27425D;
+}
+
+/* Hover animation */
+.edu-card:hover {
+  transform: scale(1.06);
+  box-shadow: 0 18px 45px rgba(14, 31, 47, 0.4);
+}
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.edu-card {
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.edu-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.about {
+  max-width: 1200px;
+  margin: 70px auto;
+  padding: 70px 80px;   /* larger box */
+
+  background: linear-gradient(
+    135deg,
+    rgba(193, 141, 180, 0.6),
+    rgba(135, 167, 208, 0.6)
+  );
+
+  border-radius: 30px;
+  box-shadow: 0 30px 70px rgba(14, 31, 47, 0.35);
+
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.about:hover {
+  transform: scale(1.02);
+  box-shadow: 0 40px 90px rgba(14, 31, 47, 0.5);
+}
+
+.about h3 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  color: #0E1B48;
+}
+
+.about p {
+  font-size: 1.12rem;
+  line-height: 1.85;
+  color: #27425D;
+}
+
+
+/* Hover animation */
+.about:hover {
+  transform: scale(1.02);
+  box-shadow: 0 25px 55px rgba(14, 31, 47, 0.4);
+}
+
+/* About title */
+.about h3 {
+  color: #0E1B48;
+}
+
+/* About text */
+.about p {
+  color: #27425D;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+/* ===============================
+   KPI SKILLS SECTION
+================================ */
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* KPI Card */
+.kpi-card {
+  padding: 25px;
+  border-radius: 18px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(135, 167, 208, 0.25),
+    rgba(193, 141, 180, 0.25)
+  );
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 15px 35px rgba(14, 31, 47, 0.25);
+
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* Hover motion */
+.kpi-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 25px 55px rgba(14, 31, 47, 0.4);
+}
+
+/* Skill name */
+.kpi-card h4 {
+  margin-bottom: 12px;
+  color: #0E1B48;
+}
+
+/* Description */
+.kpi-card p {
+  font-size: 0.9rem;
+  color: #27425D;
+  margin-top: 10px;
+}
+
+/* Progress bar container */
+.progress {
+  width: 100%;
+  height: 8px;
+  background: rgba(14, 31, 47, 0.15);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* Progress bar */
+.progress span {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: 20px;
+
+  background: linear-gradient(
+    to right,
+    #0E1B48,
+    #87A7D0,
+    #C18DB4
+  );
+
+  animation: loadBar 1.6s ease forwards;
+}
+
+/* Animation */
+@keyframes loadBar {
+  from {
+    width: 0;
+  }
+}
+/* ===============================
+   EDUCATION + CERTIFICATION SECTION
+================================ */
+
+.education-section {
+  animation: sectionFade 1s ease forwards;
+}
+
+.education-section h3 {
+  text-align: center;
+  margin-bottom: 35px;
+  color: #0E1B48;
+}
+
+/* Section entrance animation */
+@keyframes sectionFade {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.edu-card {
+  animation: cardPop 0.8s ease forwards;
+}
+
+.edu-card:nth-child(2) { animation-delay: 0.1s; }
+.edu-card:nth-child(3) { animation-delay: 0.2s; }
+.edu-card:nth-child(4) { animation-delay: 0.3s; }
+.edu-card:nth-child(5) { animation-delay: 0.4s; }
+
+@keyframes cardPop {
+  from {
+    opacity: 0;
+    transform: scale(0.9) translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+/* ===============================
+   CONTACT SECTION
+================================ */
+
+.contact-section {
+  text-align: center;
+  animation: sectionFade 1s ease forwards;
+}
+
+/* Contact card */
+.contact-section h3 {
+  font-size: 1.7rem;
+  margin-bottom: 28px;
+  color: #0E1B48;
+}
+
+.contact-section {
+  max-width: 1200px;
+  margin: 80px auto;
+  text-align: center;
+}
+
+/* Main contact box */
+.contact-card {
+  padding: 70px 80px;   /* enlarged */
+  border-radius: 30px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(14, 27, 72, 0.85),
+    rgba(39, 66, 93, 0.85)
+  );
+
+  box-shadow: 0 35px 80px rgba(14, 31, 47, 0.5);
+  transition: transform 0.45s ease, box-shadow 0.45s ease;
+
+  color: #ffffff;
+}
+
+/* Hover effect */
+.contact-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 45px 100px rgba(14, 31, 47, 0.65);
+}
+.contact-section h3 {
+  font-size: 1.7rem;
+  margin-bottom: 28px;
+  color: #0E1B48;
+}
+
+.contact-card p {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  max-width: 700px;
+  margin: 0 auto 35px;
+  color: #E2CAD8;
+}
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.contact-links a {
+  padding: 14px 26px;   /* larger buttons */
+  border-radius: 12px;
+
+  background: linear-gradient(
+    to right,
+    #C18DB4,
+    #87A7D0
+  );
+
+  color: #0E1F2F;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-links a:hover {
+  transform: translateY(-4px) scale(1.08);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+
+
+/* Hover lift */
+.contact-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 30px 70px rgba(14, 31, 47, 0.65);
+}
+
+/* Heading */
+.contact-section h3 {
+  color: #0E1B48;
+}
+
+/* Text */
+.contact-card p {
+  color: #E2CAD8;
+  font-size: 1.05rem;
+  margin-bottom: 25px;
+}
+
+/* Links container */
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* Individual links */
+.contact-links a {
+  padding: 10px 18px;
+  border-radius: 10px;
+
+  background: linear-gradient(
+    to right,
+    #C18DB4,
+    #87A7D0
+  );
+
+  color: #0E1F2F;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover animation */
+.contact-links a:hover {
+  transform: translateY(-3px) scale(1.08);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+/* ===============================
+   SECTION CONTAINERS (BIG BOXES)
+================================ */
+
+.section-box {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 60px 60px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(135, 167, 208, 0.18),
+    rgba(193, 141, 180, 0.18)
+  );
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border-radius: 26px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  box-shadow: 0 25px 60px rgba(14, 31, 47, 0.25);
+}
+/* ===============================
+   FIX WHITE LARGE BOXES (FINAL)
+================================ */
+
+.section-box {
+  background: linear-gradient(
+    135deg,
+    rgba(135, 167, 208, 0.35),  /* soft blue */
+    rgba(226, 202, 216, 0.35)   /* blush */
+  ) !important;
+
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+
+  box-shadow: 
+    0 20px 45px rgba(14, 31, 47, 0.25),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+}
+section {
+  background: transparent;
+}
+
